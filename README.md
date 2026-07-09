@@ -32,8 +32,6 @@ Whether you're a recruiter, fellow developer, or someone who loves technology, w
 
 ## 💻 Tech Stack
 
-## 💻 Tech Stack
-
 ![Python](https://img.shields.io/badge/python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/sql-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/power%20bi-F2C811?style=flat&logo=powerbi&logoColor=black)
